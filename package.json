@@ -1,6 +1,6 @@
 {
   "name": "og-svg",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Shared SVG→PNG renderer on Cloudflare Workers",
   "private": true,
   "type": "module",
